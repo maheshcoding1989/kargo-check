@@ -4,3 +4,4 @@ shards:
   - pro
 
 rotationRevision: "1"
+forceReplace: true
