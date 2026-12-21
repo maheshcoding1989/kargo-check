@@ -1,0 +1,8 @@
+shards:
+  - dev
+  - itg
+  - pro
+
+rotationRevision: "1"
+
+forceReplace: true
