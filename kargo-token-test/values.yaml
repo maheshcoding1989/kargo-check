@@ -1,7 +1,12 @@
 shards:
-  - dev
-  - itg
-  - pro
+  - name: dev
+    tokenEpoch: 2
+    forceReplace: false
+  - name: itg
+    tokenEpoch: 2
+    forceReplace: false
+  - name: pro
+    tokenEpoch: 2
+    forceReplace: false
 
-rotationRevision: "1"
-forceReplace: true
+forceReplaceAll: false
