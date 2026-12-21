@@ -28,3 +28,15 @@ Handling connection for 8080
 Handling connection for 8080
 E1221 11:01:22.032876  296810 portforward.go:391] "Unhandled Error" err="error copying from remote stream to local connection: readfrom tcp4 127.0.0.1:8080->127.0.0.1:60276: write tcp4 127.0.0.1:8080->127.0.0.1:60276: write: broken pipe"
 E1221 11:01:22.049165  296810 portforward.go:391] "Unhandled Error" err="error copying from remote stream to local connection: readfrom tcp4 127.0.0.1:8080->127.0.0.1:36498: write tcp4 127.0.0.1:8080->127.0.0.1:36498: write: broken pipe"
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+E1221 11:05:50.221860  296810 portforward.go:404] "Unhandled Error" err="error copying from local connection to remote stream: writeto tcp4 127.0.0.1:8080->127.0.0.1:47534: read tcp4 127.0.0.1:8080->127.0.0.1:47534: read: connection reset by peer"
